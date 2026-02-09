@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\rapor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\rapor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\rapor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\rapor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\kultanit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\kultanit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\kultanit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\kultanit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\hastaprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\hastaprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\sohats\\hastaprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\hastaprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\sohats\\hastainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\hastainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\hastainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\hastainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\dosyabul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\dosyabul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\dosyabul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\dosyabul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\anaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\anaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|c:\\users\\musta\\onedrive\\desktop\\vsdeneme\\sohats\\sohats\\anaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49C8F7C9-00B2-489E-99B7-234C146C9FD2}|SOHATS\\SOHATS.csproj|solutionrelative:sohats\\anaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rapor.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Rapor.cs",
+              "RelativeDocumentMoniker": "SOHATS\\Rapor.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Rapor.cs",
+              "RelativeToolTip": "SOHATS\\Rapor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:58.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rapor.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Rapor.cs",
+              "RelativeDocumentMoniker": "SOHATS\\Rapor.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Rapor.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SOHATS\\Rapor.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:57.219Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Login.cs",
+              "RelativeDocumentMoniker": "SOHATS\\Login.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Login.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SOHATS\\Login.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:55.442Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KulTanit.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\KulTanit.cs",
+              "RelativeDocumentMoniker": "SOHATS\\KulTanit.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\KulTanit.cs",
+              "RelativeToolTip": "SOHATS\\KulTanit.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:52.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KulTanit.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\KulTanit.cs",
+              "RelativeDocumentMoniker": "SOHATS\\KulTanit.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\KulTanit.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SOHATS\\KulTanit.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:52.099Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Kullanici.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Kullanici.cs",
+              "RelativeDocumentMoniker": "SOHATS\\Kullanici.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Kullanici.cs",
+              "RelativeToolTip": "SOHATS\\Kullanici.cs",
+              "ViewState": "AgIAAAACAAAAAAAAAAAAAGUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:46.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Kullanici.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Kullanici.cs",
+              "RelativeDocumentMoniker": "SOHATS\\Kullanici.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\Kullanici.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SOHATS\\Kullanici.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:45.01Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HastaProcess.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\HastaProcess.cs",
+              "RelativeDocumentMoniker": "SOHATS\\HastaProcess.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\HastaProcess.cs",
+              "RelativeToolTip": "SOHATS\\HastaProcess.cs",
+              "ViewState": "AgIAABgDAAAAAAAAAAAjwIgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:35.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HastaInform.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\HastaInform.cs",
+              "RelativeDocumentMoniker": "SOHATS\\HastaInform.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\HastaInform.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SOHATS\\HastaInform.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:28:27.789Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DosyaBul.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\DosyaBul.cs",
+              "RelativeDocumentMoniker": "SOHATS\\DosyaBul.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\DosyaBul.cs",
+              "RelativeToolTip": "SOHATS\\DosyaBul.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAADwvxgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:21:22.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DosyaBul.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\DosyaBul.cs",
+              "RelativeDocumentMoniker": "SOHATS\\DosyaBul.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\DosyaBul.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SOHATS\\DosyaBul.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:21:21.829Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HastaInform.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\HastaInform.cs",
+              "RelativeDocumentMoniker": "SOHATS\\HastaInform.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\HastaInform.cs",
+              "RelativeToolTip": "SOHATS\\HastaInform.cs",
+              "ViewState": "AgIAACwBAAAAAAAAAAAuwHQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T14:27:46.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HastaProcess.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\HastaProcess.cs",
+              "RelativeDocumentMoniker": "SOHATS\\HastaProcess.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\HastaProcess.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SOHATS\\HastaProcess.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T16:42:09.727Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AnaForm.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\AnaForm.cs",
+              "RelativeDocumentMoniker": "SOHATS\\AnaForm.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\AnaForm.cs",
+              "RelativeToolTip": "SOHATS\\AnaForm.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:21:18.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AnaForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\AnaForm.cs",
+              "RelativeDocumentMoniker": "SOHATS\\AnaForm.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Desktop\\VSDeneme\\SOHATS\\SOHATS\\AnaForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SOHATS\\AnaForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:21:17.343Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
